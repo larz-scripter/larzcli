@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "larzcli"
+version = "0.1.0"
+description = "Define a function, get a CLI. Type-hint-driven command-line interfaces with subcommands and CLI-env-default layering. Pure Python, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "larz-scripter" }]
+keywords = ["cli", "command-line", "argparse", "arguments", "argument-parser", "type-hints", "subcommands", "click-alternative", "zero-dependency", "pure-python"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/larz-scripter/larzcli"
+Repository = "https://github.com/larz-scripter/larzcli"
+Documentation = "https://github.com/larz-scripter/larzcli#readme"
+Issues = "https://github.com/larz-scripter/larzcli/issues"
+
+[tool.setuptools]
+packages = ["larzcli"]
